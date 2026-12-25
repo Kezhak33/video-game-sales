@@ -1,0 +1,7 @@
+*.zip
+*.sqlite*
+/plots/
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
