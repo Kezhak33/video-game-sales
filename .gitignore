@@ -1,6 +1,6 @@
 *.zip
 *.sqlite*
-/plots/
+!/data/database.sqlite
 .Rhistory
 .RData
 .Rproj.user/
